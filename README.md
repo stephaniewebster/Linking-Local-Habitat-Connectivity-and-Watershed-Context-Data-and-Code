@@ -1,10 +1,10 @@
-## Linking Local Habitat, Connectivity, and Watershed Context to Fish Communities in Dry Phase Refuge Habitats of Intermittent Stream
+## Linking Local Habitat, Connectivity, and Watershed Context to Fish Communities in Dry Phase Refuge Habitats of Intermittent Streams
 
 ## Authors
 Webster, S.P., Zona, J.O., Short, R.A., Ronningen, T.K., and Cheek, C.A.
 
 ## Description
-This repository contains R scripts and supplementary datasets associated with the manuscript *Linking Local Habitat, Connectivity, and Watershed Context to Fish Communities in Dry Phase Refuge Habitats of Intermittent Stream*.
+This repository contains R scripts and supplementary datasets associated with the manuscript *Linking Local Habitat, Connectivity, and Watershed Context to Fish Communities in Dry Phase Refuge Habitats of Intermittent Streams*.
 
 The code and data provided here support the analyses presented in the manuscript and are intended to promote research transparency and reproducibility.
 
