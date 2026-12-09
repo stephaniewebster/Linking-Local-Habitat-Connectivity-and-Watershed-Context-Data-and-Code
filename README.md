@@ -14,7 +14,7 @@ The main branch contains the R scripts and supporting materials used for the ana
 
 - Data processing and preparation.
 - Statistical analyses and modeling.
-- Analyses evaluating aquatic connectivity and barrier mitigation prioritization.
+- Analyses evaluating fish community and fish presence.
 - Code used to generate figures and results presented in the manuscript.
 
 Additional R functions obtained from external sources are maintained in a separate branch. See the corresponding branch README for source information and attribution.
